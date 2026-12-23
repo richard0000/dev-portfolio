@@ -5,10 +5,10 @@ export const RESUME_DATA = {
     initials: "RG",
     location: "Buenos Aires, Argentina",
     locationLink: "https://www.google.com/maps/place/Buenos+Aires",
+    headline:
+        "Senior Full-Stack Software Engineer | Ruby on Rails, TypeScript, React | AI-Assisted Development",
     about:
-        "Senior Full-Stack Software Engineer with 5+ years of specialized experience in Ruby on Rails and React. Expert in building microservices architectures, optimizing database performance, and implementing comprehensive testing strategies.",
-    summary:
-        "I am a Senior Full-Stack Engineer with a passion for building scalable, high-performance applications. With extensive experience in Ruby on Rails, React, and Microservices, I have led technical migrations, optimized high-traffic systems, and mentored engineering teams. Currently focusing on delivering robust solutions for global clients.",
+        "Senior Full-Stack Engineer with 12+ years in software development, including 7+ with Ruby on Rails. I build web applications and microservices with Ruby on Rails, React and TypeScript. I'm a Claude Certified Developer - Professional and use Claude Code and GitHub Copilot.",
     avatarUrl: "/avatar.png",
     personalWebsiteUrl: "https://ricardog.dev",
     contact: {
@@ -56,7 +56,7 @@ export const RESUME_DATA = {
             start: "Jan 2024",
             end: "Present",
             description: [
-                "Founded, architected, and built a multi-tenant booking and management SaaS platform supporting over 200 active beauty salons.",
+                "Founded, architected, and built a multi-tenant booking and management SaaS platform supporting beauty salons.",
                 "Engineered a high-performance booking system, interactive calendar, and automated WhatsApp client notification system, significantly reducing appointment cancellations.",
                 "Developed a comprehensive real-time business intelligence dashboard showcasing billing metrics, services demand, and revenue estimation."
             ],
@@ -69,9 +69,11 @@ export const RESUME_DATA = {
             start: "Apr 2024",
             end: "Present",
             description: [
-                "Engineered critical microservices for American Express (ISeatz project), ensuring high availability and processing volume.",
-                "Audited and resolved security vulnerabilities across 20+ microservices, establishing higher security and compliance benchmarks.",
-                "Designed and built new features leveraging React, Ruby on Rails, and PostgreSQL."
+                "Architected a microservices platform for a major travel booking program serving millions of users with 99.9% uptime.",
+                "Led a security task force that identified and patched critical vulnerabilities across 20+ services with minimal downtime for live transactions.",
+                "Designed new features with the client's engineering team using React, Node.js, Ruby on Rails and PostgreSQL, covered by RSpec and integration tests.",
+                "Used AI development tools to code features, write tests and review code.",
+                "Used Atlassian Rovo to create and update tasks, clean the backlog, sharpen acceptance criteria, and search and create Confluence pages."
             ],
         },
         {
@@ -131,30 +133,34 @@ export const RESUME_DATA = {
         "Frameworks & Libraries": ["Ruby on Rails", "React", "Next.js", "Node.js"],
         "Databases & APIs": ["PostgreSQL", "GraphQL", "gRPC"],
         "DevOps & Tools": ["Docker", "AWS", "Tailwind CSS", "Git"],
+        "AI Tools": ["Claude Code", "GitHub Copilot", "Cursor", "Antigravity", "Atlassian Rovo"],
     },
+    certifications: [
+        {
+            title: "Claude Certified Developer - Professional",
+            issuer: "Anthropic",
+            link: "https://www.credly.com/badges/e73d838d-d7ab-43a7-ab5a-1c3e249846ba/public_url",
+        },
+    ],
     projects: [
         {
             title: "QuieroMiTurno",
             techStack: ["Next.js", "React", "Tailwind CSS", "PostgreSQL", "WhatsApp API"],
             description:
-                "Founder and lead developer of a SaaS booking and management platform for beauty salons. Features real-time appointment scheduling, automated WhatsApp reminders, and a business dashboard with advanced revenue analytics, serving 200+ salons.",
-            // images: [
-            //     "/quieromiturno-landing.png",
-            //     "/quieromiturno-dashboard.png",
-            // ],
+                "Founder and lead developer of a SaaS booking and management platform for beauty salons. Features real-time appointment scheduling, automated WhatsApp reminders, and a business dashboard with advanced revenue analytics.",
             link: {
                 label: "quieromiturno.com",
                 href: "https://quieromiturno.com",
             },
         },
         {
-            title: "American Express Travel",
+            title: "Travel booking platform",
             techStack: ["React", "Ruby on Rails", "PostgreSQL"],
             description:
-                "Engineered critical microservices and architected new booking features for American Express Travel at Arionkoder, using React, Rails, and PostgreSQL.",
+                "Engineered critical microservices and architected new booking features for a travel booking platform at Arionkoder, using React, Rails, and PostgreSQL.",
             link: {
-                label: "americanexpress.com",
-                href: "https://www.americanexpress.com/en-us/travel/",
+                label: "",
+                href: "#",
             },
         },
         {

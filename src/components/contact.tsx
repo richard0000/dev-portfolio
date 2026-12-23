@@ -11,7 +11,7 @@ export function Contact() {
             <Card className="flex flex-col items-center text-center p-10 bg-gradient-to-br from-indigo-500/10 to-purple-500/10 border-indigo-500/20">
                 <h2 className="text-3xl font-bold tracking-tight mb-4">Get in Touch</h2>
                 <p className="text-muted-foreground max-w-md mb-8">
-                    I&apos;m currently looking for new opportunities. Whether you have a question or just want to say hi, I&apos;ll try my best to get back to you!
+                    Whether you have a question or just want to say hi, I&apos;ll try my best to get back to you!
                 </p>
 
                 <div className="flex flex-wrap gap-4 justify-center">
